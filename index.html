@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo">colorchangingdemo</p>
+    
+    <hr>
+    <h2 id="mytext2"> HELLO!!!</h2>
+    <hr>
+    <h3 class="title">Hello World! </h3>
+      <p id="currentTime"></p>
+      <script src="script.js"></script>
+    <button onclick="colorchanging()">click me!</button>
+    <button onclick="multicolorchanging()">tap me</button>
+    <script src="script.js"></script>
+    <h2>Light Bulb On/Off</h2>
+
+<img id="bulb" src="bulboff.png" width="120">
+
+<button onclick="toggleBulb()">Toggle</button>
+<div id="bulb" style="width:80px;height:80px;background:gray;border-radius:50%;"></div>
+<button onclick="ToggleBulb()">toggle</button>
+
+<script>
+  let on = false;
+
+  function ToggleBulb() {
+    on = !on;
+    document.getElementById("bulb").style.background = on ? "yellow" : "gray";
+  }
+</script>
+
+</body>
+</html>
